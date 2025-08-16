@@ -1,0 +1,41 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  text-align: center;
+  overflow: hidden;
+  margin: 0;
+  position: relative; /* important for positioning */
+}
+
+.box {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  max-width: 500px;
+}
+
+button {
+  margin: 15px;
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#yes {
+  background: #ff4d94;
+  color: white;
+}
+
+#no {
+  background: #666;
+  color: white;
+  position: absolute; /* allows movement */
+}
